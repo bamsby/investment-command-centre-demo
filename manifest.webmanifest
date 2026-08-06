@@ -1,0 +1,1 @@
+{"name":"Investment Command Centre","short_name":"ICC","description":"Local-first investment monitoring; public build contains synthetic demo data only","start_url":"/investment-command-centre-demo/","display":"standalone","background_color":"#f2f0e8","theme_color":"#0b0f0c","icons":[{"src":"/investment-command-centre-demo/icon.svg","sizes":"any","type":"image/svg+xml"}]}
